@@ -10,8 +10,8 @@
 #   sort_field: 'date'
 #   sort_reverse: true
 
-baseurl:             "/Actividad21-2A"
-url:                 "https://dpelayog.github.io"
+baseurl:             ""
+url:                 "https://main.d1brklcuzb3z84.amplifyapp.com"
 # jekyll-paginate configuration
 paginate:            5
 
@@ -29,3 +29,5 @@ author:              'Paul Le'
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+exclude:
+  - vendor/
