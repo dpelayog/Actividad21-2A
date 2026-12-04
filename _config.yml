@@ -10,6 +10,8 @@
 #   sort_field: 'date'
 #   sort_reverse: true
 
+baseurl:             "/actividad21-2A"
+url:                 "https://dpelayog.github.io"
 # jekyll-paginate configuration
 paginate:            5
 
